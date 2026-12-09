@@ -1,0 +1,52 @@
+Dimension,Category,Unweighted_N,Workforce_Share_Pct,Mean_AI_Score_2025,High_Exposure_Pct,Very_High_Exposure_Pct,Mean_Monthly_Earnings_INR
+Education,Graduate & Above,24623,14.36,0.3451,25.53,10.2,30499.0
+Education,Higher Sec / Diploma,20760,11.87,0.2487,7.88,3.1,17488.0
+Education,Middle / Secondary,58810,33.9,0.2004,1.89,0.56,13264.0
+Education,Not Literate,24657,20.31,0.1629,0.17,0.08,9188.0
+Education,Up to Primary,28940,19.56,0.1734,0.48,0.08,11181.0
+Employment Status,Casual Labor,28278,21.16,0.1149,0.04,0.0,9240.0
+Employment Status,Regular Salaried,45927,25.02,0.2907,18.6,7.52,21368.0
+Employment Status,Self-Employed,62895,39.03,0.2251,1.63,0.4,14394.0
+Employment Status,Unpaid Family Helper,20690,14.79,0.1968,0.46,0.12,
+Broad Industry Sector,Agriculture & Allied,54329,40.91,0.1633,0.05,0.02,10461.0
+Broad Industry Sector,Construction,19670,13.29,0.1203,0.66,0.26,12483.0
+Broad Industry Sector,"IT, Finance & Communications",4212,2.79,0.4893,76.43,20.64,37998.0
+Broad Industry Sector,"Mining, Manufacturing & Utilities",21318,12.75,0.2039,4.69,2.26,15650.0
+Broad Industry Sector,"Public Admin, Education, Health & Other Services",24433,12.01,0.2795,14.42,6.95,22070.0
+Broad Industry Sector,"Trade, Transport & Hospitality",33828,18.25,0.3177,4.36,1.72,16504.0
+Social Group,General,39922,23.6,0.2576,10.12,3.61,20586.0
+Social Group,OBC,63733,45.34,0.2137,4.6,1.85,14814.0
+Social Group,SC,27884,19.73,0.1848,3.34,1.28,12164.0
+Social Group,ST,26251,11.34,0.1751,2.08,0.99,11033.0
+Urban x Gender,Rural - Female,31235,22.14,0.1777,1.19,0.64,7032.0
+Urban x Gender,Rural - Male,63805,49.61,0.1939,2.72,1.22,13822.0
+Urban x Gender,Urban - Female,15390,6.63,0.2602,13.31,5.32,16289.0
+Urban x Gender,Urban - Male,47360,21.62,0.2832,13.28,4.43,23371.0
+Bengaluru Benchmark,Bengaluru Urban,1076,0.9,0.3295,28.7,4.17,31052.0
+Bengaluru Benchmark,Rest of India,151617,94.55,0.2135,5.19,2.02,15135.0
+Bengaluru Benchmark,Rest of Karnataka,5097,4.56,0.2018,4.55,2.4,15704.0
+Major States,Andhra Pradesh,5887,4.53,0.2091,5.28,2.07,16149.0
+Major States,Assam,5868,2.9,0.2121,2.88,1.22,12877.0
+Major States,Bihar,5988,6.93,0.1911,1.31,0.6,12883.0
+Major States,Chhattisgarh,4678,2.82,0.1914,2.65,1.28,11471.0
+Major States,Delhi,1207,1.02,0.2864,17.58,6.12,23603.0
+Major States,Gujarat,6651,6.02,0.2174,5.42,2.14,15555.0
+Major States,Haryana,3800,2.14,0.2434,9.14,3.96,20861.0
+Major States,Himachal Pradesh,3376,0.7,0.2026,4.84,1.82,14098.0
+Major States,Jammu & Kashmir,4664,0.89,0.2237,5.01,2.55,19884.0
+Major States,Jharkhand,4002,2.45,0.1968,2.9,1.49,11799.0
+Major States,Karnataka,6173,5.51,0.2228,8.53,2.69,18674.0
+Major States,Kerala,5046,2.42,0.2604,11.01,5.05,19943.0
+Major States,Madhya Pradesh,7857,6.21,0.1948,3.07,1.34,12966.0
+Major States,Maharashtra,13179,10.71,0.23,8.97,3.39,18784.0
+Major States,Manipur,4033,0.26,0.2184,4.37,1.8,15955.0
+Major States,Meghalaya,2540,0.33,0.1963,3.66,1.57,12982.0
+Major States,Odisha,6001,3.41,0.1983,3.4,1.18,11706.0
+Major States,Punjab,4756,2.24,0.2192,5.87,3.02,15888.0
+Major States,Rajasthan,7514,6.25,0.207,3.45,1.3,15098.0
+Major States,Tamil Nadu,9104,6.44,0.2268,7.49,2.06,16681.0
+Major States,Telangana,4256,3.4,0.2263,8.92,2.68,18655.0
+Major States,Tripura,3091,0.38,0.2142,3.68,1.79,14393.0
+Major States,Uttar Pradesh,13201,13.15,0.2037,2.97,1.25,12517.0
+Major States,Uttarakhand,2377,0.72,0.2222,5.09,1.48,15353.0
+Major States,West Bengal,9318,8.16,0.2118,4.76,1.99,12625.0

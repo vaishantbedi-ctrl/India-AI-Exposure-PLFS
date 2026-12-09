@@ -1,0 +1,6 @@
+Specification,Beta_z_AI_2025,SE_z_AI_2025,P_z_AI_2025,Implied_Pct_Premium_per_SD,Beta_Female,SE_Female,Beta_Urban,SE_Urban,State_FE,Industry_2d_FE,R2,N,District_Clusters
+(1) Bivariate WLS,0.2953,0.0086,0.0,34.36,,,,,No,No,0.1643,130626,744
+(2) + Demographics & Emp Status,0.1827,0.0067,0.0,20.05,-0.7162,0.0157,0.2405,0.0175,No,No,0.3757,130626,744
+(3) + Human Capital (Education),0.1003,0.0047,0.0,10.55,-0.6885,0.0151,0.2097,0.0168,No,No,0.4281,130626,744
+(4) + State & 2-Digit Industry FE,0.0764,0.0049,0.0,7.94,-0.6465,0.0153,0.1572,0.0105,Yes,Yes,0.5,130626,744
+(5) Salaried Only + Formality + FE,0.0153,0.005,0.00213,1.54,-0.421,0.0173,0.1798,0.0125,Yes,Yes,0.5673,45069,740
